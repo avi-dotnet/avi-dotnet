@@ -72,9 +72,9 @@ I work daily with AI development tools (Claude, GitHub Copilot, ChatGPT, Gemini,
 
 | Project | What it shows |
 |---|---|
-| [**dotnet-clean-api-starter**](https://github.com/abhipiu/dotnet-clean-api-starter) | ASP.NET Core 8 Web API in clean-architecture style — JWT auth, Swagger, EF Core, Redis cache-aside, global error handling |
-| [**signalr-realtime-chat**](https://github.com/abhipiu/signalr-realtime-chat) | Real-time chat with SignalR — rooms, presence tracking, typing indicators, live message delivery |
-| [**ai-agent-playground-dotnet**](https://github.com/abhipiu/ai-agent-playground-dotnet) | A ReAct-style AI agent loop in C# — tool registry, mock LLM for offline runs, pluggable OpenAI-compatible endpoint |
+| [**dotnet-clean-api-starter**](https://github.com/avi-dotnet/dotnet-clean-api-starter) | ASP.NET Core 8 Web API in clean-architecture style — JWT auth, Swagger, EF Core, Redis cache-aside, global error handling |
+| [**signalr-realtime-chat**](https://github.com/avi-dotnet/signalr-realtime-chat) | Real-time chat with SignalR — rooms, presence tracking, typing indicators, live message delivery |
+| [**ai-agent-playground-dotnet**](https://github.com/avi-dotnet/ai-agent-playground-dotnet) | A ReAct-style AI agent loop in C# — tool registry, mock LLM for offline runs, pluggable OpenAI-compatible endpoint |
 
 ---
 
@@ -91,7 +91,7 @@ I work daily with AI development tools (Claude, GitHub Copilot, ChatGPT, Gemini,
 
 ## Currently Exploring
 
-🤖 **AI agents in .NET** — building ReAct-style agent loops with tool calling, and learning how LLM-driven automation fits into enterprise .NET systems. See [ai-agent-playground-dotnet](https://github.com/abhipiu/ai-agent-playground-dotnet).
+🤖 **AI agents in .NET** — building ReAct-style agent loops with tool calling, and learning how LLM-driven automation fits into enterprise .NET systems. See [ai-agent-playground-dotnet](https://github.com/avi-dotnet/ai-agent-playground-dotnet).
 
 ---
 
